@@ -3,7 +3,7 @@ require('dotenv').config();
 
 const uri = process.env.MONGO_URI;
 
-const connection = () => {
+const connecttoDB = () => {
     mongoose.connect(uri)
     .then(() => {
         console.log(`Successfully connected to MongoDB`);
@@ -11,4 +11,4 @@ const connection = () => {
     .catch(error => console.error(`Connection error`, error));
 }
 
-module.exports = connection;
+module.exports = connecttoDB;
