@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 const { Schema } = mongoose;
 
-const ProductSchema = new Schema({
+const productSchema = new Schema({
     name: {
         type: String,
         required: [true, `Product name is required`]
@@ -29,3 +29,6 @@ const ProductSchema = new Schema({
         default: Date.now
     }
 })
+
+const Product = mongoose.model('Product', productSchema);
+module.exports = Product;
