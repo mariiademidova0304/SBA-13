@@ -1,5 +1,6 @@
 const express = require('express');
 const router = express.Router();
+const productController = require('../controllers/productController');
 
 router.post('/api/products', (req,res) => {
     res.send(`Created product`);
