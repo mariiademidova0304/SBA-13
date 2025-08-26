@@ -2,14 +2,14 @@ const express = require('express');
 const router = express.Router();
 const productController = require('../controllers/productController');
 
-router.post('/api/products', (req,res) => {
-    res.send(`Created product`);
-})
+router.post('/api/products', productController.createProduct);
 
-router.get('/api/products/:id', )
+router.get('/api/products/:id', productController.readProductByID);
 
-router.put('/api/products/:id', )
+router.put('/api/products/:id', productController.updateProduct);
 
-router.delete('/api/products/:id', )
+router.delete('/api/products/:id', productController.deleteProduct);
 
-router.get('/api/products', )
+router.get('/api/products', productController.readProductsQueries);
+
+module.exports = router;
